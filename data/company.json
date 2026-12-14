@@ -15,7 +15,7 @@
   },
   "outcome": {
     "en": "Our system is fast, agile, and natively intelligent. Our neural networks enable industrial robots to perceive and interact with their environment in real time, making them pick objects like a human would, insinctively.\nThis allows our robots to pick any kind of object just by using standard 2D industrial cameras, removing the 3D cameras limitations and achieving unmatched speeds at a fraction of the cost.",
-    "it": "Il nostro sistema è veloce, agile e nativamente intelligente. Le nostre reti neurali neurali permettono ai robot industriali di percepire e interagire con l'ambiente circostante in tempo reale, consentendo loro di prelevare oggetti in modo istintivo, proprio come farebbe un essere umano.\nQuesto permette ai robot di prelevare qualsiasi tipo di oggetto utilizzando semplici telecamere industriali 2D, superando i limiti delle telecamere 3D e raggiungendo velocità ineguagliabili a una frazione del costo."
+    "it": "Il nostro sistema è veloce, agile e nativamente intelligente. Le nostre reti neurali permettono ai robot industriali di percepire e interagire con l'ambiente circostante in tempo reale, consentendo loro di prelevare oggetti in modo istintivo, proprio come farebbe un essere umano.\nQuesto permette ai robot di prelevare qualsiasi tipo di oggetto utilizzando semplici telecamere industriali 2D, superando i limiti delle telecamere 3D e raggiungendo velocità ineguagliabili a una frazione del costo."
   },
   "features": {
     "step1": {
@@ -45,7 +45,7 @@
       },
       "desc": {
         "en": "Factory installation is fast and the robot operates with extreme precision from day one, ensuring immediate ROI.",
-        "it": "L'installazione in fabbrica è rapida er il robot opera con estrema precisione fin dal primo giorno, garantendo ROI immediato."
+        "it": "L'installazione in fabbrica è rapida e il robot opera con estrema precisione fin dal primo giorno, garantendo ROI immediato."
       }
     }
   },
