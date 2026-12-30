@@ -30,14 +30,28 @@ fill="#000000" stroke="none">
 
 # Instinct Robotics
 
-Innovative computer vision solutions for industrial robotics, leveraging state-of-the-art simulation and robust technology.
+The public website of Instinct Robotics and of RAPT-OS, the software that runs a whole robot cell: configuration, simulation, programming, execution and monitoring.
 
-## Run Locally
+It is a static site: Next.js (static export), React, one hand-written stylesheet. Italian is served at `/`, English at `/en/`.
 
-**Prerequisites:** Node.js
+## Run locally
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in `.env.local` to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Needs Node.js 22.
+
+1. Install the dependencies: `npm ci`
+2. Copy `.env.example` to `.env.local` and fill in the three EmailJS values. Without them the contact form opens the visitor's mail program instead of sending.
+3. Start the dev server: `npm run dev`
+
+`npm run build` writes the static site to `out/`.
+
+## Where things are
+
+- `app/(it)` and `app/(en)/en`: the pages (home, `rapt-os` download page, `privacy`).
+- `components/site`: the page sections and the interactive parts (the vision lens, the stages, the vision board, the hardware tabs, the contact form).
+- `content/it.ts` and `content/en.ts`: all the copy, same shape in both languages.
+- `content/hero-objects.json` and `content/fair-objects.json`: the outlines shown by the lens and by the vision board. They are the real output of the product's vision on the pictures in `public/media`.
+- `data/company.json`: company data, installer link and privacy texts.
+
+## Deploy
+
+A push to `main` runs `.github/workflows/deploy.yml`: it loads the `NEXT_PUBLIC_*` values from Bitwarden Secrets Manager, builds the site and publishes it to GitHub Pages (`public/CNAME` sets the domain). The deploy stops if the EmailJS public key is missing.
