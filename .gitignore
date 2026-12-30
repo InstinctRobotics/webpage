@@ -5,3 +5,5 @@ coverage/
 *.log
 .env.local
 out/
+.taste-skill/
+*.tsbuildinfo
